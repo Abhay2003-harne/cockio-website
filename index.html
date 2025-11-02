@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COCKIO</title>
+  <!-- bootstrap cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- fontawesome cdn -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-dark fixed-top">
+    <div class="container-fluid">
+      <h1 id="logo"><img src="images/Logo.svg" alt="img"></h1>
+      <button class="navbar-toggler bg-white " type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse "  id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+            <li class="px-3 nav-item ">
+              <a class=" nav-link active" id="navs" aria-current="page" href="index.html">HOME</a>
+            </li>
+            <li class="px-3 nav-item">
+              <a class=" nav-link" id="navs" href="about.html">ABOUT</a>
+            </li>
+            <li class="px-3 nav-item">
+              <a class=" nav-link" id="navs" href="events.html">EVENTS</a>
+            </li>
+            <li class="px-3 nav-item">
+              <a class=" nav-link" id="navs" href="gallery.html">GALLERY</a>
+            </li>
+            <li class="px-3 nav-item">
+              <a class=" nav-link" id="navs" href="blog.html">BLOG</a>
+            </li>
+            
+            <li class="px-3 nav-item">
+              <a class=" nav-link" id="navs" href="contact.html">CONTACT US</a>
+            </li>
+
+            <li class="px-3 nav-item dropdown">
+              
+            </li>
+          </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Carousel -->
+
+  <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      
+      <div class="carousel-item active" data-bs-interval="1000">
+        <img src="images/Main-Banner-1.jpg" class="d-block w-100 position-relative" alt="..." style="height: 100vh;object-fit: cover;">
+        <div class="carousel-caption bg-transparent" id="carousel-content">
+          <h6 class="">THE GREAT COCKTAIL RECIPES</h6>
+          <p class="display-4" id="title">POPULAR COCKTAILS</p>
+          <a href="#"><button class="btn border-white px-3 px-md-5 py-2">READ MORE</button></a>
+        </div>
+      </div>
+
+
+      <div class="carousel-item " data-bs-interval="2000">
+        <img src="images/Main-Banner-2.jpg" class="d-block w-100 position-relative" alt="..." style="height: 100vh;object-fit: cover;">
+        <div class="carousel-caption  bg-transparent " id="carousel-content">
+          <h6 class="scs">THE GREAT COCKTAIL RECIPES</h6>
+          <p class="display-4">COCKTAIL DRINKS</p>
+          <a href="#"><button class="btn border-white px-3 px-md-5 py-2">READ MORE</button></a>
+        </div>
+      </div>
+
+
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+  <div class="bg-black px-5 ">
+    <div class="content1 text-center flex-column align-content-center">
+      <h5 class="text-white fw-bolder mb-3 text-">ABOUT COCKTAIL</h5>
+      <p class="display-5 fw-bold text-white mb-4" id="title">A COCKTAIL DRINK</p>
+        <a href="#"><button class="btn border-white px-3 px-md-5 py-2">READ MORE</button></a>
+    </div>
+  </div>
+
+
+  <div class="parallax">
+    <div class="parallaxcontent text-center  flex-column align-content-center">
+      <h5 class="text-white">INSTRUMENTAL ROCK</h5>
+          <p class="display-1 text-white fw-bold" id="title">ALCOHOLIC DRINK</p>
+          <a href="#"><button class="btn border-white px-5 py-2">READ MORE</button></a>
+    </div>
+  </div>
+
+  <div class="specials bg-black" id="navspecials">
+    <div class="specialscontent text-center flex-column align-content-center">
+      <h4 class="text-white fw-bolder ">THIS WEEK'S SPECIALS</h4>
+      <p class="display-5 fw-bold text-white" id="title">WE RECOMMEND </p>
+    </div>
+    <div class="container-fluid ">
+      <div class="row justify-content-center bg-black">
+        <div class="col col-12 col-md-6 col-lg-4 ">
+          <div class="body overflow-hidden mb-4">
+          <picture class="overflow-hidden"><img src="images/gallery01.jpg" class="img-fluid w-100" alt=""></picture>
+        </div>
+          <h4 class="text-center text-white mb-3">COCO SPICE</h4>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-4 ">
+          <div class="body overflow-hidden mb-4">
+          <picture class="overflow-hidden"><img src="images/gallery02.jpg" class="img-fluid w-100" alt=""></picture>
+        </div>
+          <h4 class="text-center text-white mb-3">TEQUILA SUNRISE</h4>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-4 ">
+          <div class="body overflow-hidden mb-4">
+          <picture class="overflow-hidden"><img src="images/gallery03.jpg" class="img-fluid w-100" alt=""></picture>
+        </div>
+        <h4 class="text-center text-white mb-3">CUBA LIBRE</h4>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-4  ">
+          <div class="body overflow-hidden mb-4">
+          <picture class="overflow-hidden"><img src="images/gallery04.jpg" class="img-fluid w-100" alt=""></picture>
+        </div>
+          <h4 class="text-center text-white mb-3">OLD FASHIONED</h4>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-4  ">
+          <div class="body overflow-hidden mb-4">
+          <picture class="overflow-hidden"><img src="images/gallery05.jpg" class="img-fluid w-100" alt=""></picture>
+        </div>
+          <h4 class="text-center text-white mb-3">WHISKEY SOUR</h4>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-4  ">
+          <div class="body overflow-hidden mb-4">
+          <picture class="overflow-hidden"><img src="images/gallery06.jpg" class="img-fluid w-100" alt=""></picture>
+        </div>
+          <h4 class="text-center text-white mb-3">MOSCOW MULE</h4>
+        </div>
+      </div>  
+    </div>
+  </div>  
+
+  <div class="counter">
+    <div class="parallaxcontent text-center  flex-column align-content-center">
+      <h5 class="text-white">LEMON SLUSH</h5>
+          <p class="display-1 text-white fw-bold" id="title">SOFT DRINK</p>
+          <a href="#"><button class="btn border-white px-5 py-2">READ MORE</button></a>
+    </div>
+  </div>
+  
+  <div class="blogs bg-black" id="navblog">
+    <div class="blogscontent text-center flex-column align-content-center">
+      <h4 class="text-white fw-bolder ">COCKTAIL BLOG</h4>
+      <p class="display-5 fw-bold text-white" id="title">BEST COCKTAIL BLOG </p>
+    </div>
+    <div class="container-fluid border-2">
+      <div class="row pb-5 justify-content-center">
+        <div class="col col-12 col-md-6 col-lg-4">
+          <img src="images/blog07.jpg" class="img-fluid mb-4" alt="">
+          <p class="text-white h4 fw-bold ">HIP HOP WIRED TO DANCE MAKE</p>
+          <div class="d-flex flex-row">
+            <i class="fa-solid fa-calendar mt-1 text-white"></i>
+            <p class="text-white ms-2">06 NOVEMBER 2021</p>
+          </div>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-4" >
+          <img src="images/blog01.jpg" class="img-fluid mb-4" alt="">
+          <p class="text-white h4 fw-bold ">MUSIC BUSINESS WORLDWIDE</p>
+          <div class="d-flex flex-row">
+            <i class="fa-solid fa-calendar mt-1 text-white"></i>
+            <p class="text-white ms-2">07 MAY 2022</p>
+          </div>
+        </div>
+        <div class="col col-sm-12 col-md-6 col-lg-4">
+          <img src="images/blog02.jpg" class="img-fluid mb-4" alt="">
+          <p class="text-white h4 fw-bold ">GIVEAWAYS ROCK TO ALL</p>
+          <div class="d-flex flex-row">
+            <i class="fa-solid fa-calendar mt-1 text-white"></i>
+            <p class="text-white ms-2">29 JUNE 2022</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div></div>
+  <div class="gridcontainer bg-black pb-5"> 
+
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col col-12 col-md-6 col-lg-3  ">
+          <p class="text-center text-white fs-1"><i class="fa-solid fa-glass-water"></i></p>
+          <h4 class="text-center text-white">SOFT DRINK</h4>
+          <p class="text-center text-white">Alienum phaedrum torquatos nec detraxit periculis exnihil.</p>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-3  ">
+          <p class="text-center text-white fs-1"><i class="fa-solid fa-martini-glass-citrus"></i></p>
+          <h4 class="text-center text-white">BEST COCKTAILS</h4>
+          <p class="text-center text-white">Alienum phaedrum torquatos nec detraxit periculis exnihil.</p>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-3  ">
+          <p class="text-center text-white fs-1"><i class="fa-solid fa-glass-whiskey"></i></p>
+          <h4 class="text-center text-white">ALCOHOLIC DRINKS</h4>
+          <p class="text-center text-white">Alienum phaedrum torquatos nec detraxit periculis exnihil.</p>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-3  ">
+          <p class="text-center text-white fs-1"><i class="fa-solid fa-users"></i></p>
+          <h4 class="text-center text-white">BEST CHOICE</h4>
+          <p class="text-center text-white">Alienum phaedrum torquatos nec detraxit periculis exnihil.</p>
+        </div>
+      </div>  
+    </div>
+
+    <div class="container-fluid ">
+      <div class="row justify-content-center overflow-hidden">
+        <div class="col-6 col-md-4 col-lg-2 mb-4 overflow-hidden"><img src="images/01.jpg" alt="" class="  img-fluid gallery"></div>
+        <div class="col-6 col-md-4 col-lg-2 mb-4 overflow-hidden"><img src="images/02.jpg" alt="" class="  img-fluid gallery"></div>
+        <div class="col-6 col-md-4 col-lg-2 mb-4 overflow-hidden"><img src="images/03.jpg" alt="" class="  img-fluid gallery"></div>
+        <div class="col-6 col-md-4 col-lg-2 mb-4 overflow-hidden"><img src="images/04.jpg" alt="" class="  img-fluid gallery"></div>
+        <div class="col-6 col-md-4 col-lg-2 mb-4 overflow-hidden"><img src="images/05.jpg" alt="" class="  img-fluid gallery"></div>
+        <div class="col-6 col-md-4 col-lg-2 mb-4 overflow-hidden"><img src="images/06.jpg" alt="" class="  img-fluid gallery"></div>
+      </div>
+    </div>
+  </div>
+  <!-- footer -->
+  <div class="footer bg-black pb-5" id="navfooter">
+    <div class="container-fluid px-5 py-5 ">
+      <div class="row ">
+        <div class="col col-12 col-md-6 col-lg-3 mb-3">
+          <h4 class=" text-white mb-4">BOOKINGS</h4>
+          <p class=" text-white me-3">502 New Design Str, Melbourne, San Francisco, CA 94110, United States of America​ Australia</p>
+          <p class=" text-white">T: 1 123-456-789</p>
+          <p class=" text-footer">Email:demo@example.com</p>
+          <div class=" text-white d-flex flex-row">
+            <i class="fa-brands fa-instagram mx-2" id="flogo"></i>
+            <i class="fa-brands fa-facebook-f mx-2"id="flogo"></i>
+            <i class="fa-brands fa-x-twitter mx-2"id="flogo"></i>
+            <i class="fa-brands fa-youtube mx-2"id="flogo"></i>
+          </div>
+          
+        </div>
+        <div class="col col-12 col-md-6 col-lg-3 mb-3">
+          <h4 class=" text-white mb-4">INFORMATION</h4>
+          <p class=" text-footer">Product Support</p>
+          <p class=" text-footer">Checkout</p>
+          <p class=" text-footer">Report Abuse</p>
+          <p class=" text-footer">Redeem Voucher</p>
+          <p class=" text-footer">Order Status</p>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-3 mb-3">
+          <h4 class=" text-white mb-4">SUPPORT</h4>
+          <p class=" text-footer">Policies & Rules</p>
+          <p class=" text-footer">Privacy Policy</p>
+          <p class=" text-footer">License Policy</p>
+          <p class=" text-footer">My Account</p>
+          <p class=" text-footer">Locality</p>
+        </div>
+        <div class="col col-12 col-md-6 col-lg-3 mb-3 ">
+          <h4 class=" text-white mb-4">NEWSLETTER</h4>
+          <form action="">
+          <input class="bg-transparent text-white w-100 mb-2" type="email" placeholder="EMAIL">
+          <textarea class="bg-transparent text-white w-100 mb-2" placeholder="MESSAGE"></textarea>
+          <button class="btn border-white border-1 w-75">Send Message</button>
+          </form>
+        </div>
+      </div>
+      <div class="underline bg-light ">
+      <p class="text-white text-center pt-3 ">@ Copyright 2025 <a href="#"> Abhay </a> - All Rights Reserved</p>
+      </div>
+    </div>
+  </div>  
+ 
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

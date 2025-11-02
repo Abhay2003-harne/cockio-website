@@ -1,0 +1,169 @@
+*{
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+#searchlogo{
+  margin-left: 20%;
+}
+#searchlogo:hover{
+ cursor: pointer;
+}
+#navs{
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+#logo img{
+height: 10vh;
+width: 10vw;
+margin: 0% 30%;  
+}
+@media screen and ( max-width:768px){
+#logo img{
+width: 30vw;
+} 
+}
+#navbarSupportedContent{
+  margin-left: 15%;
+}
+#logo{
+  padding-right: 30%;
+}
+/* hero */
+.hero-sec {
+  background: url(images/breadcrumb.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: scroll;
+  height: 70vh;
+  width: 100%;
+}
+
+/* second sec */
+.second-sec{
+  padding: 0% 10%;
+}
+.highlight {  
+  font-weight: 600;
+  }
+.section-heading {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.btn-outline-light {
+  border-radius: 0;
+}
+
+/* parallax */
+.parallax{
+background:url(images/Parallax-01.jpg) fixed;
+height:100%;
+width: 100%;
+background-position: center;
+}
+.parallaxcontent{
+height:100%;
+width: 100%;
+padding: 20% 0%;
+}
+.parallax .btn{
+  color: white;
+}
+.parallax .btn:hover{
+color: black;
+background-color: white;
+}
+
+/* accordion */
+.small-img{
+  width: 30vw;
+  height: auto;
+  border-radius: 8px;
+}
+.accordion{
+  padding: 0% 10%;
+}
+.accordion-button {
+  background-color: transparent;
+  color: white;
+}
+.accordion-button:not(.collapsed) {
+  background-color:transparent;
+  color: white;
+}
+.accordion-body {
+  color: rgb(204, 204, 204);
+}
+/* second-parallax */
+.counter{
+background:url(images/counter.jpg) fixed;
+height:auto;
+width: 100%;
+background-position: center;
+}
+.counter .btn{
+  color:white;
+}
+.counter .btn:hover{
+  color: black;
+  background-color: white;
+}
+
+/* ourstaff */
+.our-staff{
+  padding: 5% 0%;
+}
+.our-staff img:hover{
+  transform: scale(1.1);
+  transition: 1s;
+}
+.staff-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.staff-name {
+  font-weight: bold;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+.staff-role {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+
+/* footer */
+#flogo:hover{
+cursor: pointer;
+}
+::placeholder{
+color: white;
+font-weight: normal;
+}
+.footer .btn{
+  border-radius: 0%;
+  color: white;
+}
+.footer .btn:hover{
+  background-color: white;
+  color: black;
+}
+.underline{
+height: 1.5px;
+margin: 0% 10%;
+}
+.footer .text-footer{
+color: white;
+width: fit-content;
+}
+.footer .text-footer:hover{
+  color: grey;
+  cursor: pointer;
+}
+.footer a{
+  text-decoration: none;
+  color: white;
+}

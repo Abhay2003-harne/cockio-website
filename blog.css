@@ -1,0 +1,145 @@
+*{
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+#searchlogo{
+  margin-left: 20%;
+}
+#searchlogo:hover{
+ cursor: pointer;
+}
+#navs{
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+#logo img{
+height: 10vh;
+width: 10vw;
+margin: 0% 30%;  
+}
+@media screen and ( max-width:768px){
+#logo img{
+width: 30vw;
+} 
+}
+#navbarSupportedContent{
+  margin-left: 15%;
+}
+#logo{
+  padding-right: 30%;
+}
+/* hero */
+.hero-sec {
+  background: url(images/breadcrumb.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: scroll;
+  height: 70vh;
+  width: 100%;
+}
+
+/* Main */
+.main-section{
+  padding: 0% 3%;
+}
+.main-section .end-line{
+  width: 100%;
+  padding: 0.5px 140px;
+  height: 1px;
+}
+.main-section .side-line{
+  width: 70%;
+  padding: 0.5px 140px;
+  height: 1px;
+}
+.main-section .category-name{
+  width: fit-content;
+}
+.main-section .category-name:hover{
+  cursor: pointer;
+}
+.main-section .recent p:hover{
+  cursor: pointer;
+}
+.main-section .recent img{
+  height: 10vh;
+  width: auto;
+}
+.main-section .left-banner{
+  width: fit-content;
+}
+.main-section .left-banner img:hover{
+  transform: scale(1.1);
+  transition: 400ms;
+}
+.main-section .left-banner img{
+  height: 41vh;
+  width: auto; 
+}
+.blog-card {
+position: relative;
+overflow: hidden;
+background: rgb(17, 17, 17);
+border: none;
+border-radius: 4px;
+}
+
+.blog-card img {
+width: 100%;
+height: auto;
+display: block;
+}
+
+.blog-card .content {
+padding: 15px;
+}
+
+.blog-title {
+font-weight: bold;
+font-size: 1.1rem;
+margin-bottom: 5px;
+text-transform: uppercase;
+}
+
+.blog-date {
+font-size: 0.875rem;
+color: rgb(187, 187, 187);
+}
+
+
+
+/* footer */
+#flogo:hover{
+cursor: pointer;
+}
+::placeholder{
+color: white;
+font-weight: normal;
+}
+.footer .btn{
+  border-radius: 0%;
+  color: white;
+}
+.footer .btn:hover{
+  background-color: white;
+  color: black;
+}
+.underline{
+height: 1.5px;
+margin: 0% 10%;
+}
+.footer .text-footer{
+color: white;
+width: fit-content;
+}
+.footer .text-footer:hover{
+  color: grey;
+  cursor: pointer;
+}
+.footer a{
+  text-decoration: none;
+  color: white;
+}
